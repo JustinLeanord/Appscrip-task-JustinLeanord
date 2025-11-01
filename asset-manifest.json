@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.css": "/static/css/main.3ba3c98d.css",
-    "main.js": "/static/js/main.a8ae3596.js",
-    "index.html": "/index.html",
-    "main.3ba3c98d.css.map": "/static/css/main.3ba3c98d.css.map",
-    "main.a8ae3596.js.map": "/static/js/main.a8ae3596.js.map"
+    "main.css": "/Appscrip-task-JustinLeanord/static/css/main.3ba3c98d.css",
+    "main.js": "/Appscrip-task-JustinLeanord/static/js/main.a8ae3596.js",
+    "index.html": "/Appscrip-task-JustinLeanord/index.html",
+    "main.3ba3c98d.css.map": "/Appscrip-task-JustinLeanord/static/css/main.3ba3c98d.css.map",
+    "main.a8ae3596.js.map": "/Appscrip-task-JustinLeanord/static/js/main.a8ae3596.js.map"
   },
   "entrypoints": [
     "static/css/main.3ba3c98d.css",
