@@ -1,0 +1,67 @@
+
+.card-buttons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  gap: 10px;
+}
+
+
+.btn {
+  flex: 1;
+  padding: 8px 10px;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+
+.add-btn {
+  background-color: #007bff;
+  color: #fff;
+}
+
+.add-btn:hover {
+  background-color: #0056b3;
+}
+
+
+.view-btn {
+  background-color: #f0f0f0;
+  color: #333;
+  border: 1px solid #ddd;
+  height:40px;
+}
+
+.view-btn:hover {
+  background-color: #e0e0e0;
+  border-color: #ccc;
+}
+
+
+@media (max-width: 480px) {
+  .card-buttons {
+    flex-direction: column;
+  }
+
+  .btn {
+    width: 100%;
+    margin-right:10px;
+  }
+}
+
+.icon {
+    margin-left: 10px;
+}
+.button {
+    margin-right: 10px;
+}
+.button-group {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
